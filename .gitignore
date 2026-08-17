@@ -1,0 +1,7 @@
+__pycache__/
+.build_deps/
+build/
+dist/
+tcl_runtime/
+*.spec
+*.png
